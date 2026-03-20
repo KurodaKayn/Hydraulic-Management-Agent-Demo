@@ -1,4 +1,4 @@
-import { reservoirSchedulingWorkflow } from "../workflows/reservoirScheduling";
+import { reservoirSchedulingWorkflow } from "../workflows/reservoirScheduling.js";
 
 async function runReservoirSchedulingExample() {
   console.log('=== 水库调度示例 ===\n');

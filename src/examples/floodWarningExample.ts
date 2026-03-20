@@ -1,4 +1,4 @@
-import { floodWarningWorkflow } from "../workflows/floodWarning";
+import { floodWarningWorkflow } from "../workflows/floodWarning.js";
 
 async function runFloodWarningExample() {
   console.log('=== 防汛预警示例 ===\n');

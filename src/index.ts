@@ -1,9 +1,9 @@
 import { Mastra } from "@mastra/core";
-import { waterConservancyAgent } from "./agents/waterConservancyAgent";
-import { floodWarningWorkflow } from "./workflows/floodWarning";
-import { reservoirSchedulingWorkflow } from "./workflows/reservoirScheduling";
-import { waterMonitoringWorkflow } from "./workflows/waterMonitoring";
-import { waterQualityAnalysisWorkflow } from "./workflows/waterQualityAnalysis";
+import { waterConservancyAgent } from "./agents/waterConservancyAgent.js";
+import { floodWarningWorkflow } from "./workflows/floodWarning.js";
+import { reservoirSchedulingWorkflow } from "./workflows/reservoirScheduling.js";
+import { waterMonitoringWorkflow } from "./workflows/waterMonitoring.js";
+import { waterQualityAnalysisWorkflow } from "./workflows/waterQualityAnalysis.js";
 
 const mastra = new Mastra({
   agents: {

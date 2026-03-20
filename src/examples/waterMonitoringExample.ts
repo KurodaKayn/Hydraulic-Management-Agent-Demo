@@ -1,4 +1,4 @@
-import { waterMonitoringWorkflow } from "../workflows/waterMonitoring";
+import { waterMonitoringWorkflow } from "../workflows/waterMonitoring.js";
 
 async function runWaterMonitoringExample() {
   console.log('=== 水利监测示例 ===\n');

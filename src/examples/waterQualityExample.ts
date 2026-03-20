@@ -1,4 +1,4 @@
-import { waterQualityAnalysisWorkflow } from "../workflows/waterQualityAnalysis";
+import { waterQualityAnalysisWorkflow } from "../workflows/waterQualityAnalysis.js";
 
 async function runWaterQualityExample() {
   console.log('=== 水质分析示例 ===\n');
